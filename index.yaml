@@ -2,7 +2,7 @@ apiVersion: v1
 entries:
   inji-certify:
   - apiVersion: v2
-    created: "2026-10-12T07:37:32.079714904Z"
+    created: "2026-12-01T08:52:51.278528144Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -10,7 +10,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart for inji certify service
-    digest: 0d2b9236ab4638a164b95abf3ff9c0c74e559c98a0484a07d4bd686e27b47d7c
+    digest: 2a51e03a6a16aaba29eef339b65ad0426dee309b106fe0c8039715ff80c64d21
     home: https://inji.io
     keywords:
     - mosip
@@ -277,6 +277,30 @@ entries:
     urls:
     - https://inji.github.io/helm/inji-certify-0.0.1-develop.tgz
     version: 0.0.1-develop
+  inji-certify-apitestrig:
+  - apiVersion: v2
+    created: "2026-12-01T08:52:51.279965557Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - bitnami-common
+      version: 1.x.x
+    description: A Helm chart to deploy APITESTRIG for INJI certify
+    digest: 3c456bd9d3f1afed8e223d295677881d88242917f935f85265b6b55270926969
+    home: https://inji.io
+    keywords:
+    - inji
+    - inji-certify
+    - apitestrig
+    maintainers:
+    - email: info@inji.io
+      name: INJI
+    name: inji-certify-apitestrig
+    type: application
+    urls:
+    - https://inji.github.io/helm/inji-certify-apitestrig-1.0.0-rc.2-develop.tgz
+    version: 1.0.0-rc.2-develop
   inji-verify-service:
   - apiVersion: v2
     created: "2026-11-17T09:42:24.104975816Z"
@@ -1776,4 +1800,4 @@ entries:
     urls:
     - https://inji.github.io/helm/truckpass-usecase-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-01T08:51:57.731856222Z"
+generated: "2026-12-01T08:52:51.277157041Z"
