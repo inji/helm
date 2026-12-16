@@ -303,7 +303,7 @@ entries:
     version: 1.0.0-rc.2-develop
   inji-verify-service:
   - apiVersion: v2
-    created: "2026-12-15T13:29:40.022908248Z"
+    created: "2026-12-16T07:29:49.469949091Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -311,7 +311,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart for Inji's verify service module
-    digest: 9e923677eb710dbc1a26c8ed85a0bd5f625e35d5ada02e34d7fd93328f4df425
+    digest: 409d26569a6209e18eed5f8bc5db5d291a7f020b3ae82bdd23097756ea401a67
     home: https://inji.io
     keywords:
     - mosip
@@ -672,7 +672,7 @@ entries:
     version: 0.0.1-develop
   inji-verify-ui:
   - apiVersion: v2
-    created: "2026-12-15T13:29:40.024747328Z"
+    created: "2026-12-16T07:29:49.471591177Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -680,7 +680,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart for Inji's verify ui module
-    digest: b2833fef866a7e04807e2988c924b333481f134bd4d66d15f17e6fe3ab8b695e
+    digest: 78be50dcc6c64b68039439ffb93f20e3faf84b61beeb2f32e6531f4187793709
     home: https://inji.io
     keywords:
     - mosip
@@ -1041,7 +1041,7 @@ entries:
     version: 0.0.1-develop
   inji-verify-uitestrig:
   - apiVersion: v2
-    created: "2026-12-15T13:29:40.027555011Z"
+    created: "2026-12-16T07:29:49.473668475Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -1049,7 +1049,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart to deploy UITESTRIG for Inji Verify UI
-    digest: 072d7be5533d268c6deea73884c7b0d73277378b67a65e843def5f7ea5d942ba
+    digest: 7819c74c19618b56616f06a98cda12b6d33fa2678ba8dd6b53c22c71db61db1c
     home: https://inji.io
     keywords:
     - mosip
@@ -1169,7 +1169,7 @@ entries:
     version: 0.0.1-develop
   injiverify-apitestrig:
   - apiVersion: v2
-    created: "2026-12-15T13:29:40.029294405Z"
+    created: "2026-12-16T07:29:49.475748417Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -1177,7 +1177,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart to deploy APITESTRIG for Inji Verify
-    digest: 8ccd4eb12e403754a4488bc368bf0e7540624fd16d6b4c04474b014f67e06701
+    digest: 73f3b8a64c67123baffe194c2847a39600a8deedf35cfc75b312d8c082caf7f8
     home: https://inji.io
     keywords:
     - mosip
@@ -1800,4 +1800,4 @@ entries:
     urls:
     - https://inji.github.io/helm/truckpass-usecase-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-15T13:29:40.020634149Z"
+generated: "2026-12-16T07:29:49.467492503Z"
