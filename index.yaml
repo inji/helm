@@ -1487,7 +1487,7 @@ entries:
     version: 0.0.1-develop
   mimoto:
   - apiVersion: v2
-    created: "2026-12-01T08:51:57.733756831Z"
+    created: "2026-12-22T09:50:27.511780613Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -1495,7 +1495,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart for INJI mimoto Application
-    digest: d8c17cf5228fcb9b94c27a19f162ccf199bb908a780a6eefcbf6622c90dad2d9
+    digest: c95c9582c2675e0f13b7e1e96fb0f50d8fb53c54b5448f46ab598eae4cb878d3
     home: https://inji.io
     keywords:
     - mosip
@@ -1730,7 +1730,7 @@ entries:
     version: 0.0.1-develop
   mimoto-apitestrig:
   - apiVersion: v2
-    created: "2026-12-01T08:51:57.735681735Z"
+    created: "2026-12-22T09:50:27.513144978Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -1738,7 +1738,7 @@ entries:
       - bitnami-common
       version: 1.x.x
     description: A Helm chart to deploy APITESTRIG for INJI mimoto
-    digest: 427a19266f8456fa51639f26ed80c042cddd940f27562f1725c62adbce7f1ae1
+    digest: f5c733fcfd034c6d17de14ec3ec032740a37edd3c48a367e0e6ca86a920ab01d
     home: https://inji.io
     keywords:
     - inji
@@ -1800,4 +1800,4 @@ entries:
     urls:
     - https://inji.github.io/helm/truckpass-usecase-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-17T10:19:34.023723919Z"
+generated: "2026-12-22T09:50:27.510389668Z"
