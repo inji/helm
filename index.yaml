@@ -1142,7 +1142,7 @@ entries:
     version: 0.0.1-develop
   inji-wallet-uitestrig:
   - apiVersion: v2
-    created: "2026-12-01T08:49:32.928138152Z"
+    created: "2026-12-23T12:03:34.011874873Z"
     dependencies:
     - name: common
       repository: https://charts.bitnami.com/bitnami
@@ -1151,7 +1151,7 @@ entries:
       version: 1.x.x
     description: A Helm chart to deploy the INJI Wallet UI test rig (Android and iOS
       UI automation cronjobs)
-    digest: 62d97a18c9044332e618b78ab3b5f780596af5c7bca03a5bff63c763c808006b
+    digest: 38941a783eb16818859e0870ff71561f07f0cbf159420e2502dbf5a2ed506541
     home: https://inji.io
     keywords:
     - mosip
@@ -1822,4 +1822,4 @@ entries:
     urls:
     - https://inji.github.io/helm/truckpass-usecase-0.0.1-develop.tgz
     version: 0.0.1-develop
-generated: "2026-12-22T18:56:25.20661334Z"
+generated: "2026-12-23T12:03:34.009488552Z"
